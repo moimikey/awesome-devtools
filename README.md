@@ -105,6 +105,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 ### Presentation
 
 - [Ray.so](https://ray.so) - Create beautiful images of code snippets.
+- [Skillry Animated Chart Generator](https://skillry.dev/animated-chart-generator) - Turn pasted CSV data into 60fps bar chart races, animated bar charts, or animated line charts and export MP4, transparent WebM, PNG, or SVG locally in the browser.
 - [snapify](https://snappify.com/editor) - Snappify enables you to create stunning presentations, with first-class support for code snippets.
 
 ### Regex
