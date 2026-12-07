@@ -18,6 +18,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 
 - [Hoppscotch](https://hoppscotch.io) - A lightweight, web-based API development suite.
 - [Reqbin](https://reqbin.com) - REST & SOAP API Online Testing Tool
+- [SpecStream](https://specstream.ai/search-api) - Live web search API ($1/1,000 fast, drop-in replacement for Google Custom Search JSON API before Jan 1, 2027), Extract API ($0.80/1,000), and MCP server.
 
 ### Copy/Paste Scripts & Styles
 
