@@ -113,6 +113,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 - [ExtendsClass](https://extendsclass.com/regex-tester.html) - PHP/Python/Ruby/JavaScript regex matching.
 - [Regexr](http://www.regexr.com/) - JavaScript regex matching.
 - [Regulex](https://jex.im/regulex) - JavaScript Regular Expression Visualizer.
+- [Toolblip Regex Pattern Builder](https://toolblip.com/tools/regex-pattern-builder) - Assemble a JavaScript regex from building blocks and test it against sample text.
 
 ### Transformation
 
@@ -154,6 +155,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 ### Cheat Sheets
 
 - [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org) - A concise collection of high value information on specific application security topics.
+- [Toolblip Shell Command Reference](https://toolblip.com/tools/shell-command-reference) - Searchable shell and git command reference with copyable examples. Commands are not executed.
 
 ### CSS Inliners
 
@@ -184,6 +186,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 - [numverify](https://numverify.com/) - Validate phone numbers from over 200 countries.
 - [OpenAPI Validator](https://apinotes.io/openapi-validator) - Validate OpenAPI 3.1, 3.0 & Swagger 2.0 specifications. Paste JSON/YAML, upload files, or fetch from URL.
 - [Pythonium](https://pythonium.net/linter) - Validate Python code.
+- [Toolblip JWT Decoder](https://toolblip.com/tools/jwt-decoder) - Inspect a JWT's header, payload and expiry in the browser. Decoding does not verify the signature.
 - [YAML Validator](https://puredevtools.tools/yaml-validator/) - Validate YAML syntax with error line numbers, format with custom indentation, and convert to JSON. Client-side processing.
 
 ## Security
