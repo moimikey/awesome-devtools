@@ -196,6 +196,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 - [Self-Signed Certificate Generator](http://selfsignedcertificate.com/) - A self-signed certificate generator.
 
 ### Test
+- [CoreSec.io](https://coresec.io) - Passive website and API security scanner: TLS, security headers, DNS and email auth, open ports, exposed source maps and leaked client keys, with the exact fix for each finding. Free guest scan, no sign-up or install.
 
 - [HSTS Preload](https://hstspreload.org) - Check HSTS preload status and elibility.
 - [Mozilla Observatory](https://observatory.mozilla.org) - A set of tools to analyze your website and inform you if you are utilizing the many available methods to secure it.
