@@ -192,6 +192,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 
 - [Mozilla SSL Configuration Generator](https://ssl-config.mozilla.org) - SSL configuration generator for various server software and platforms.
 - [Self-Signed Certificate Generator](http://selfsignedcertificate.com/) - A self-signed certificate generator.
+- [asicordx SSL Checker](https://tool.asicordx.com/dev/ssl.html) - Check a site's SSL certificate: issuer, expiry, chain and TLS versions. Free, no sign-up.
 
 ### Test
 
