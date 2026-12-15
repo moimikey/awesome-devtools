@@ -68,6 +68,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 
 ### Generators
 
+- [DataSimula Fixture Studio](https://datasimula.com/fixture-studio/) - Generate deterministic SQLite, DuckDB, Parquet, and MSW 2 test fixtures from SQL DDL or OpenAPI 3.x contracts locally in the browser.
 - [har2sdk](https://har2sdk.vercel.app/) - Paste a browser HAR file and generate a typed TypeScript fetch SDK with semantic method names, resource grouping, and auth detection.
 - [JSONGenerator](https://www.jsongenerator.io) - Create random JSON data
 - [Mockium](https://softwium.com/mockium/) - Create test data
