@@ -67,6 +67,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 
 ### Generators
 
+- [Emailit Countdown Timer](https://emailit.com/tools/countdown/) - Generate live animated GIF countdown timers for HTML emails in your browser with custom colors, labels, and timezone support.
 - [JSONGenerator](https://www.jsongenerator.io) - Create random JSON data
 - [Pure CSS Apple](http://purecssapple.com/) - Pure CSS Apple devices with scrollable media
 - [Readme](https://nxt-readme.vercel.app) - All in one tool to quickly generate a readme for your project or github profile.
