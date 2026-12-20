@@ -185,6 +185,8 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 - [OpenAPI Validator](https://apinotes.io/openapi-validator) - Validate OpenAPI 3.1, 3.0 & Swagger 2.0 specifications. Paste JSON/YAML, upload files, or fetch from URL.
 - [Pythonium](https://pythonium.net/linter) - Validate Python code.
 - [YAML Validator](https://puredevtools.tools/yaml-validator/) - Validate YAML syntax with error line numbers, format with custom indentation, and convert to JSON. Client-side processing.
+- [Rolenod DevTools](https://rolenod-devtools.vercel.app) - 15 free, instant, no-signup browser tools for developers and SEO/GEO (JSON/YAML/CSV formatter, JWT decoder, regex tester, AI crawler & robots.txt auditor, meta/OG preview, HTTP header inspector).
+
 
 ## Security
 
