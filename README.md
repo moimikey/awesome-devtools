@@ -59,6 +59,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 - [ApiNotes](https://apinotes.io/openapi-diff) - Compare two OpenAPI 3.x & Swagger 2.0 specifications side by side. Detect breaking changes, added/removed endpoints, and parameter diffs.
 - [Diff Text](https://difftext.com/) - Quickly highlight differences in plain text, code, or JSON files.
 - [JSONDiffPatch](https://benjamine.github.io/jsondiffpatch) - Run a visual or non-visual diff on two JSON blobs.
+- [SheetForge CSV Diff](https://stunning-pixie-69caa5.netlify.app/tools/compare-two-csv-files-offline.html) - Compare and reconcile two CSV/TSV files by key column offline in the browser with currency normalization and UTF-8 BOM diff export. Zero uploads.
 
 ### File Sharing
 
@@ -126,6 +127,8 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 - [JSONFormatOnline](https://jsonformatonline.com) - Format, validate and convert JSON locally in the browser, no data sent to servers.
 - [Markdown to HTML](https://markdowntohtml.com) - Paste or type your markdown and see it rendered as HTML. Download or copy the resulting HTML.
 - [Markdown Tools](https://markdowntools.com) - Tools to convert Markdown to/from a number of formats. E.g. Html to Markdown, or a CSV to a Markdown table.
+- [SheetForge CSV to JSON](https://stunning-pixie-69caa5.netlify.app/tools/csv-to-json-converter-offline.html) - Convert CSV/TSV to typed, nested JSON or NDJSON strictly in browser memory with zero uploads.
+- [SheetForge JSON to CSV](https://stunning-pixie-69caa5.netlify.app/tools/json-to-csv-converter-offline.html) - Flatten nested JSON arrays and NDJSON/JSONL into Excel-safe UTF-8 BOM CSV locally in the browser. Zero uploads.
 - [Sucrase](https://sucrase.io) - Super-fast Babel alternative
 - [SWC](https://swc.rs/playground) - compile JS/TS files using modern JS features and outputs valid code that is supported by all major browsers.
 - [Terser](https://try.terser.org/) - JavaScript parser, mangler and compressor toolkit for ES6+
