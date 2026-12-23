@@ -88,6 +88,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 ### Performance
 
 - [Perflink](https://perf.link) - JS benchmarks
+- [Redirect Timing](https://maestrogtm.com/redirect-timing/) - Measure HTTP redirect delays and spot lost campaign tags in a local HAR file.
 
 ### Playgrounds
 
