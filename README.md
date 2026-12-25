@@ -44,6 +44,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 
 ### Diagramming & Scratch
 
+- [Archify](https://archify.si/mermaid-editor) - Client-side, Apache-2.0 Mermaid-to-SVG and `.excalidraw` editor powered by a deterministic layout engine, plus an interactive architecture diagram skill for AI coding agents.
 - [asciiflow](https://asciiflow.com) - ASCIIFlow is a client-side only web based application for drawing ASCII diagrams.
 - [dbdiagram](https://dbdiagram.io/d) - Draw Entity-Relationship Diagrams, Painlessly.
 - [dot-to-ascii](https://dot-to-ascii.ggerganov.com) - Graphviz to ASCII converter using Graph::Easy.
