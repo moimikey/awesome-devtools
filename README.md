@@ -22,7 +22,8 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 ### Copy/Paste Scripts & Styles
 
 - [crontab guru](https://crontab.guru/) - The quick and simple editor for cron schedule expressions by Cronitor
-- [Devtools Tips](https://devtoolstips.org) - Copy-and-paste'able collection of useful cross-browser DevTools snippets.
+- [Devtools Tips](https://devtoolstips.org) - Copy-and-paste'able collection of useful cross-browser DevTools snippets. 
+- [ShortcutGrid Cron Expression Builder](https://shortcutgrid.com/tools/cron-expression-builder/) - Free interactive cron builder and validator supporting Unix, Cronie, GitHub Actions, Cloudflare Workers, Quartz, AWS EventBridge, and Spring dialects with next-run previews.
 
 ### CSS
 
