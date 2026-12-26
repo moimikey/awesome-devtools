@@ -28,6 +28,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 
 - [Ceaser](http://matthewlein.com/ceaser/) - CSS easing animation tool with cubic-bezier curves.
 - [Clippy](https://bennettfeely.com/clippy) - CSS clip-path maker and editor.
+- [FoldCheck Galaxy Z Fold 8 Simulator](https://foldcheck.com/galaxy-z-fold-8-simulator) - Free browser-based foldable CSS layout simulator for Samsung Galaxy Z Fold 8, Galaxy Z TriFold, and dual-screen breakpoints.
 - [Responsive Patterns](http://bradfrost.github.io/this-is-responsive/patterns.html) - Collection of responsive web design patterns.
 - [transition.css](https://www.transition.style) - Drop-in CSS transitions
 - [Type Fluidity](https://wearerequired.github.io/fluidity) - Fluid typography `clamp` value generator
