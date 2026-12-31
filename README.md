@@ -144,6 +144,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 ### Browser Information
 
 - [What's My Browser?](http://www.whatsmybrowser.org/) - Detailed, shareable information about your web browser.
+- [What Your Browser Leaks Checker](https://atavacron.com/headers/) - Shows the request headers, network, TLS and browser details your browser sends, each explained in plain English.
 
 ### CDN
 
