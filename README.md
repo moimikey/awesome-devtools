@@ -153,6 +153,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 
 ### Cheat Sheets
 
+- [DeskCheatSheet](https://deskcheatsheet.com/) - Free browser-based cheat sheets for Excel, Google Sheets, Windows 11, SQL, regex, and Git, plus client-side tools.
 - [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org) - A concise collection of high value information on specific application security topics.
 
 ### CSS Inliners
