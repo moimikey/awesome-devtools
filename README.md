@@ -87,6 +87,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 
 ### Performance
 
+- [Browser Mouse Hardware Bench](https://github.com/yhlzluo/browser-mouse-hardware-bench) — Zero-dependency MIT single-file browser bench measuring pointerdown-to-pointerup click dwell (ms), DOM click pipeline lag, `getCoalescedEvents()` flick trajectories, and 250ms scroll encoder reversals.
 - [Perflink](https://perf.link) - JS benchmarks
 
 ### Playgrounds
